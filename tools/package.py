@@ -47,7 +47,7 @@ def main():
         "licenses/GPL-3.0.txt": engine / "LICENSE-GPL",
         "licenses/ndsrecomp-MIT.txt": engine / "LICENSE-MIT",
         "licenses/THIRD_PARTY_ATTRIBUTION.md": engine / "THIRD_PARTY_ATTRIBUTION.md",
-        "licenses/recomp-ui-LICENSE": ROOT / "recomp-ui/LICENSE",
+        "licenses/recomp-ui-LICENSE": ROOT / "ndsrecomp/third_party/recomp-ui/LICENSE",
         "licenses/imgui-LICENSE.txt": ROOT / "recomp-ui/src/third_party/imgui/LICENSE.txt",
         "licenses/SDL3-LICENSE.txt": args.toolchain_bin.parent / "share/licenses/SDL3/LICENSE.txt",
         "licenses/MinGW-GCC-COPYING3": args.toolchain_bin.parent / "share/licenses/gcc-libs/COPYING3",
