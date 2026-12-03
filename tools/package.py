@@ -48,7 +48,7 @@ def main():
         "licenses/ndsrecomp-MIT.txt": engine / "LICENSE-MIT",
         "licenses/THIRD_PARTY_ATTRIBUTION.md": engine / "THIRD_PARTY_ATTRIBUTION.md",
         "licenses/recomp-ui-LICENSE": ROOT / "ndsrecomp/third_party/recomp-ui/LICENSE",
-        "licenses/imgui-LICENSE.txt": ROOT / "recomp-ui/src/third_party/imgui/LICENSE.txt",
+        "licenses/imgui-LICENSE.txt": ROOT / "ndsrecomp/third_party/recomp-ui/src/third_party/imgui/LICENSE.txt",
         "licenses/SDL3-LICENSE.txt": args.toolchain_bin.parent / "share/licenses/SDL3/LICENSE.txt",
         "licenses/MinGW-GCC-COPYING3": args.toolchain_bin.parent / "share/licenses/gcc-libs/COPYING3",
         "licenses/MinGW-GCC-RUNTIME": args.toolchain_bin.parent / "share/licenses/gcc-libs/COPYING.RUNTIME",
@@ -62,7 +62,7 @@ def main():
         if path.is_file():
             files["assets/" + path.relative_to(assets).as_posix()] = path
     metadata = dict(version="0.1.0", boot="firmware", source=revision(ROOT),
-                    ndsrecomp=revision(engine), recomp_ui=revision(ROOT / "recomp-ui"),
+                    ndsrecomp=revision(engine), recomp_ui=revision(engine / "third_party/recomp-ui"),
                     files={name: sha256(path) for name, path in files.items()})
     check_pe_dependencies(files, args.toolchain_bin / "objdump.exe")
     write_archive(args.out, files, {"build.json": json.dumps(metadata, indent=2) + "\n"})
