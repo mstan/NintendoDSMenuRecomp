@@ -17,7 +17,7 @@ screen_layout = "stacked"
 
 [framework]
 path = "ndsrecomp"
-pin = "4a5ba612ae24e674efef1f51f9f14c3e37f8a20a"
+pin = "d4f44d46df345d446176d7f29c646ca5ae9feb82"
 
 [build]
 # Firmware boot programs are loaded from the player's original image by the
