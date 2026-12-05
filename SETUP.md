@@ -30,4 +30,6 @@ The BIOS directory is used for isolated compiler-training Play only; no
 retail BIOS or firmware bytes are compiled or shipped in the release.
 The engine's `stage` and `package` commands produce the application and ZIP.
 `package` also requires default-history source pins and an `--archive` path.
-The supported original input identities are recorded in `inputs.toml`.
+The BIOS identities and the 256 KiB firmware reference used for qualification
+are recorded in `inputs.toml`. Each console's original firmware may have a
+different hash; its original contents are validated when booted.
