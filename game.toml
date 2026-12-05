@@ -1,0 +1,40 @@
+[game]
+name = "Nintendo DS Menu"
+id = "nds-system-menu"
+kind = "firmware"
+version = "v0.1.1"
+rom = "firmware.bin"
+rom_size = 262144
+sha1 = "ae22de59fbf3f35ccfbeacaeba6fa87ac5e7b14b"
+sha256 = "dda30945f375dcefa14127a4924f7c8757e56c7c2fb0b61f80302ef586a8da45"
+
+[system]
+boot = "firmware"
+
+[display]
+adaptive_capability = "none"
+screen_layout = "stacked"
+
+[framework]
+path = "ndsrecomp"
+pin = "364540a7fc237b94acdfea15e3c6cb124fbb4943"
+
+[build]
+# Firmware boot programs are loaded from the player's original image by the
+# shared host bootstrap and executed by the engine's native CPU providers.
+# No captured RAM bank or retail BIOS bytes are compiled into this title.
+banks = []
+
+[launcher]
+profile = "NintendoDSMenuRecomp"
+mod_prefix = "nds-menu"
+legacy_inputs = "menu-inputs.cfg"
+firmware_state = "firmware-state.bin"
+boxart = "docs/menu.tga"
+screen_layout = 0
+online = false
+hd_rendering = false
+prime_controls = false
+
+[package.asset_notices]
+"assets/img/boxart.tga" = { source = "docs/menu.tga", notice = "docs/ARTWORK.md" }
